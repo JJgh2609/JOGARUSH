@@ -22,12 +22,12 @@
   "futbol": {
     "segmento": "futbol",
     "etiqueta": "FÚTBOL",
-    "titulo": "🚨 ¡EXPULSAN A IDRISSI TRAS SU DOBLETE! 😱 ¿CHIVAS LO PROVOCÓ O FUE INJUSTA LA ROJA? ⚽",
-    "videoId": "urR1jIrVDoA",
-    "url": "https://www.youtube.com/shorts/urR1jIrVDoA",
-    "miniatura": "https://i.ytimg.com/vi/urR1jIrVDoA/maxresdefault.jpg",
-    "fecha_playlist": "2026-11-28T00:43:26Z",
-    "fecha_video": "2026-11-28T00:46:32Z"
+    "titulo": "🚨 ¡LOS JUGADORES DEL AMÉRICA LE FALLARON A ALMADA! 😱 ¡ELIMINADOS Y SIN GOLES! ⚽",
+    "videoId": "0PavTcfKvRk",
+    "url": "https://www.youtube.com/shorts/0PavTcfKvRk",
+    "miniatura": "https://i.ytimg.com/vi/0PavTcfKvRk/maxresdefault.jpg",
+    "fecha_playlist": "2026-11-29T20:33:51Z",
+    "fecha_video": "2026-11-29T20:37:19Z"
   },
   "gaming": {
     "segmento": "gaming",
@@ -50,6 +50,16 @@
     "fecha_video": "2026-10-26T19:50:57Z"
   },
   "ultimos_shorts": [
+    {
+      "segmento": "futbol",
+      "etiqueta": "FÚTBOL",
+      "titulo": "🚨 ¡LOS JUGADORES DEL AMÉRICA LE FALLARON A ALMADA! 😱 ¡ELIMINADOS Y SIN GOLES! ⚽",
+      "videoId": "0PavTcfKvRk",
+      "url": "https://www.youtube.com/shorts/0PavTcfKvRk",
+      "miniatura": "https://i.ytimg.com/vi/0PavTcfKvRk/maxresdefault.jpg",
+      "fecha_playlist": "2026-11-29T20:33:51Z",
+      "fecha_video": "2026-11-29T20:37:19Z"
+    },
     {
       "segmento": "futbol",
       "etiqueta": "FÚTBOL",
@@ -89,16 +99,6 @@
       "miniatura": "https://i.ytimg.com/vi/y6xObS92Mss/maxresdefault.jpg",
       "fecha_playlist": "2026-11-26T06:22:13Z",
       "fecha_video": "2026-11-26T12:00:19Z"
-    },
-    {
-      "segmento": "futbol",
-      "etiqueta": "FÚTBOL",
-      "titulo": "😱 ¡AMÉRICA NO PUDO CONTRA 10! 🔥 ¡MONTERREY RESISTE Y TOLUCA DESPERTÓ! ⚽",
-      "videoId": "2GNzi_oqzdc",
-      "url": "https://www.youtube.com/shorts/2GNzi_oqzdc",
-      "miniatura": "https://i.ytimg.com/vi/2GNzi_oqzdc/maxresdefault.jpg",
-      "fecha_playlist": "2026-11-26T05:32:06Z",
-      "fecha_video": "2026-11-26T05:35:05Z"
     }
   ],
   "youtube_destacados": [
@@ -121,5 +121,5 @@
       "en_vivo": false
     }
   ],
-  "_actualizado": "2026-11-29T17:47:02+00:00"
+  "_actualizado": "2026-11-30T00:08:38+00:00"
 }
