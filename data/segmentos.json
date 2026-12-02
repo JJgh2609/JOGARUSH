@@ -103,6 +103,15 @@
   ],
   "youtube_destacados": [
     {
+      "titulo": "🔴 LiVe - eN ViVo - RoBLoX BRaiNRoT 🧠🔥 | ¡MARTES DE TACOS BROS!",
+      "videoId": "JOXL9T6D_Fs",
+      "url": "https://www.youtube.com/watch?v=JOXL9T6D_Fs",
+      "embed": "https://www.youtube.com/embed/JOXL9T6D_Fs?rel=0",
+      "miniatura": "https://i.ytimg.com/vi/JOXL9T6D_Fs/maxresdefault.jpg",
+      "fecha_video": "2026-12-02T12:18:21Z",
+      "en_vivo": false
+    },
+    {
       "titulo": "🔴 LiVe - eN ViVo - RoBLoX BRaiNRoT 🧠🔥 | ¡BUSCANDO TRADES CON MUCHA AURA! #2k",
       "videoId": "HMQlkktt8rs",
       "url": "https://www.youtube.com/watch?v=HMQlkktt8rs",
@@ -110,16 +119,7 @@
       "miniatura": "https://i.ytimg.com/vi/HMQlkktt8rs/maxresdefault.jpg",
       "fecha_video": "2026-11-28T17:21:49Z",
       "en_vivo": false
-    },
-    {
-      "titulo": "🔴 LiVe - eN ViVo - RoBLoX BRaiNRoT 🧠🔥 | ¡BUSCANDO TRADES CON MUCHA AURA! #1k",
-      "videoId": "rCqSvMRTvhU",
-      "url": "https://www.youtube.com/watch?v=rCqSvMRTvhU",
-      "embed": "https://www.youtube.com/embed/rCqSvMRTvhU?rel=0",
-      "miniatura": "https://i.ytimg.com/vi/rCqSvMRTvhU/maxresdefault.jpg",
-      "fecha_video": "2026-11-27T04:50:45Z",
-      "en_vivo": false
     }
   ],
-  "_actualizado": "2026-12-01T16:00:05+00:00"
+  "_actualizado": "2026-12-02T15:05:27+00:00"
 }
