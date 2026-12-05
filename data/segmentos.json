@@ -103,23 +103,23 @@
   ],
   "youtube_destacados": [
     {
-      "titulo": "🔴 LiVe - eN ViVo - RoBLoX BRaiNRoT 🧠🔥 | ¡MARTES DE TACOS BROS!",
-      "videoId": "JOXL9T6D_Fs",
-      "url": "https://www.youtube.com/watch?v=JOXL9T6D_Fs",
-      "embed": "https://www.youtube.com/embed/JOXL9T6D_Fs?rel=0",
-      "miniatura": "https://i.ytimg.com/vi/JOXL9T6D_Fs/maxresdefault.jpg",
-      "fecha_video": "2026-12-02T12:18:21Z",
-      "en_vivo": false
+      "titulo": "🔴 EN VIVO | ROBLOX BRAINROT 🧠🔥 ¡TRADES CON MUCHA AURA! ¿SALDREMOS GANANDO? 😱 2",
+      "videoId": "PEVvH8BnaiY",
+      "url": "https://www.youtube.com/watch?v=PEVvH8BnaiY",
+      "embed": "https://www.youtube.com/embed/PEVvH8BnaiY?rel=0",
+      "miniatura": "https://i.ytimg.com/vi/PEVvH8BnaiY/maxresdefault.jpg?v=6b146d31",
+      "fecha_video": "2026-12-05T03:02:13Z",
+      "en_vivo": true
     },
     {
       "titulo": "🔴 EN VIVO | ROBLOX BRAINROT 🧠🔥 ¡TRADES CON MUCHA AURA! ¿SALDREMOS GANANDO? 😱",
       "videoId": "BQB2QXMLRz0",
       "url": "https://www.youtube.com/watch?v=BQB2QXMLRz0",
       "embed": "https://www.youtube.com/embed/BQB2QXMLRz0?rel=0",
-      "miniatura": "https://i.ytimg.com/vi/BQB2QXMLRz0/maxresdefault.jpg?v=6b1362b5",
-      "fecha_video": "2026-12-02T00:11:05Z",
+      "miniatura": "https://i.ytimg.com/vi/BQB2QXMLRz0/maxresdefault.jpg",
+      "fecha_video": "2026-12-05T15:59:22Z",
       "en_vivo": false
     }
   ],
-  "_actualizado": "2026-12-05T11:52:55+00:00"
+  "_actualizado": "2026-12-05T20:26:35+00:00"
 }
