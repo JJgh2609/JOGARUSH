@@ -22,12 +22,12 @@
   "futbol": {
     "segmento": "futbol",
     "etiqueta": "FÚTBOL",
-    "titulo": "🚨 ¡LOS JUGADORES DEL AMÉRICA LE FALLARON A ALMADA! 😱 ¡ELIMINADOS Y SIN GOLES! ⚽",
-    "videoId": "0PavTcfKvRk",
-    "url": "https://www.youtube.com/shorts/0PavTcfKvRk",
-    "miniatura": "https://i.ytimg.com/vi/0PavTcfKvRk/maxresdefault.jpg",
-    "fecha_playlist": "2026-11-29T20:33:51Z",
-    "fecha_video": "2026-11-29T20:37:19Z"
+    "titulo": "¡NO PUEDE SER! 😱 CRUZ AZUL 2-1 CHIVAS, ¡EL MISMO RESULTADO DE HACE 39 AÑOS!",
+    "videoId": "vz347dGY_NM",
+    "url": "https://www.youtube.com/shorts/vz347dGY_NM",
+    "miniatura": "https://i.ytimg.com/vi/vz347dGY_NM/maxresdefault.jpg",
+    "fecha_playlist": "2026-12-11T04:33:34Z",
+    "fecha_video": "2026-12-11T04:36:32Z"
   },
   "gaming": {
     "segmento": "gaming",
@@ -50,6 +50,16 @@
     "fecha_video": "2026-10-26T19:50:57Z"
   },
   "ultimos_shorts": [
+    {
+      "segmento": "futbol",
+      "etiqueta": "FÚTBOL",
+      "titulo": "¡NO PUEDE SER! 😱 CRUZ AZUL 2-1 CHIVAS, ¡EL MISMO RESULTADO DE HACE 39 AÑOS!",
+      "videoId": "vz347dGY_NM",
+      "url": "https://www.youtube.com/shorts/vz347dGY_NM",
+      "miniatura": "https://i.ytimg.com/vi/vz347dGY_NM/maxresdefault.jpg",
+      "fecha_playlist": "2026-12-11T04:33:34Z",
+      "fecha_video": "2026-12-11T04:36:32Z"
+    },
     {
       "segmento": "futbol",
       "etiqueta": "FÚTBOL",
@@ -89,19 +99,18 @@
       "miniatura": "https://i.ytimg.com/vi/wR0FTw_5HKk/maxresdefault.jpg",
       "fecha_playlist": "2026-11-26T23:52:53Z",
       "fecha_video": "2026-11-26T23:55:25Z"
-    },
-    {
-      "segmento": "futbol",
-      "etiqueta": "FÚTBOL",
-      "titulo": "🔥 ¡CHIVAS Y CRUZ AZUL EN PELIGRO! 😱 Pachuca y León buscan la SORPRESA | Liguilla MX ⚽",
-      "videoId": "y6xObS92Mss",
-      "url": "https://www.youtube.com/shorts/y6xObS92Mss",
-      "miniatura": "https://i.ytimg.com/vi/y6xObS92Mss/maxresdefault.jpg",
-      "fecha_playlist": "2026-11-26T06:22:13Z",
-      "fecha_video": "2026-11-26T12:00:19Z"
     }
   ],
   "youtube_destacados": [
+    {
+      "titulo": "🔴 LiVe - eN ViVo - RoBLoX BRaiNRoT 🧠🔥 | ¡TRADES CON MUCHA AURA! ¿GANANCIA O ESTAFA?",
+      "videoId": "eRWrA84qZFQ",
+      "url": "https://www.youtube.com/watch?v=eRWrA84qZFQ",
+      "embed": "https://www.youtube.com/embed/eRWrA84qZFQ?rel=0",
+      "miniatura": "https://i.ytimg.com/vi/eRWrA84qZFQ/maxresdefault.jpg",
+      "fecha_video": "2026-12-10T14:25:09Z",
+      "en_vivo": false
+    },
     {
       "titulo": "🔴 LiVe - eN ViVo - RoBLoX 🧠🌮 ¡MARTES DE TACOS! 🔥 ¿NOS SALE UN BRAINROT SECRETO?",
       "videoId": "T46IaN5n_58",
@@ -110,16 +119,7 @@
       "miniatura": "https://i.ytimg.com/vi/T46IaN5n_58/maxresdefault.jpg",
       "fecha_video": "2026-12-09T12:51:35Z",
       "en_vivo": false
-    },
-    {
-      "titulo": "🔴 LiVe - eN ViVo - RoBLoX BRaiNRoT 🧠🔥 | ¡TRADES CON MUCHA AURA! ¿GANANCIA O ESTAFA?",
-      "videoId": "eRWrA84qZFQ",
-      "url": "https://www.youtube.com/watch?v=eRWrA84qZFQ",
-      "embed": "https://www.youtube.com/embed/eRWrA84qZFQ?rel=0",
-      "miniatura": "https://i.ytimg.com/vi/eRWrA84qZFQ/maxresdefault.jpg?v=6b19f2da",
-      "fecha_video": "2026-12-09T01:18:38Z",
-      "en_vivo": false
     }
   ],
-  "_actualizado": "2026-12-10T09:31:48+00:00"
+  "_actualizado": "2026-12-11T05:50:15+00:00"
 }
