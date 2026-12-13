@@ -103,6 +103,15 @@
   ],
   "youtube_destacados": [
     {
+      "titulo": "🔴 LiVe - eN ViVo - RoBLoX BRaiNRoT 🧠🔥| ¡EVENTO DE SABADO! | TRADEA CON JOGARUSH 😎",
+      "videoId": "I4B4C60lQEM",
+      "url": "https://www.youtube.com/watch?v=I4B4C60lQEM",
+      "embed": "https://www.youtube.com/embed/I4B4C60lQEM?rel=0",
+      "miniatura": "https://i.ytimg.com/vi/I4B4C60lQEM/maxresdefault.jpg",
+      "fecha_video": "2026-12-13T09:27:08Z",
+      "en_vivo": false
+    },
+    {
       "titulo": "🔴 LiVe - eN ViVo - RoBLoX BRaiNRoT 🧠🔥| ¡TRADES CON AURA! ¿GANANCIA O ESTAFA? | TRADEA CON JOGARUSH 😎",
       "videoId": "y38lrxw6fnw",
       "url": "https://www.youtube.com/watch?v=y38lrxw6fnw",
@@ -110,16 +119,7 @@
       "miniatura": "https://i.ytimg.com/vi/y38lrxw6fnw/maxresdefault.jpg",
       "fecha_video": "2026-12-12T19:27:27Z",
       "en_vivo": false
-    },
-    {
-      "titulo": "🔴 LiVe - eN ViVo - RoBLoX BRaiNRoT 🧠🔥| ¡EVENTO DE SABADO! | TRADEA CON JOGARUSH 😎",
-      "videoId": "I4B4C60lQEM",
-      "url": "https://www.youtube.com/watch?v=I4B4C60lQEM",
-      "embed": "https://www.youtube.com/embed/I4B4C60lQEM?rel=0",
-      "miniatura": "https://i.ytimg.com/vi/I4B4C60lQEM/maxresdefault.jpg?v=6b1da1ac",
-      "fecha_video": "2026-12-12T05:23:01Z",
-      "en_vivo": false
     }
   ],
-  "_actualizado": "2026-12-13T05:56:40+00:00"
+  "_actualizado": "2026-12-13T21:28:23+00:00"
 }
