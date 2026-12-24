@@ -103,6 +103,15 @@
   ],
   "youtube_destacados": [
     {
+      "titulo": "🔴 ¡CREAMOS NUESTRO PROPIO JUEGO EN ROBLOX! 😱 ALUXES: Tierra de Dioses 🇲🇽",
+      "videoId": "slM__y2L6nw",
+      "url": "https://www.youtube.com/watch?v=slM__y2L6nw",
+      "embed": "https://www.youtube.com/embed/slM__y2L6nw?rel=0",
+      "miniatura": "https://i.ytimg.com/vi/slM__y2L6nw/maxresdefault.jpg?v=6b2c65eb",
+      "fecha_video": "2026-12-24T00:21:07Z",
+      "en_vivo": false
+    },
+    {
       "titulo": "🔴 LiVe - eN ViVo - RoBLoX BRaiNRoT 🧠🔥| ¡EVENTO DE MARTES! | TRADEA CON JOGARUSH 😎",
       "videoId": "5s9a2_pU1IE",
       "url": "https://www.youtube.com/watch?v=5s9a2_pU1IE",
@@ -110,16 +119,7 @@
       "miniatura": "https://i.ytimg.com/vi/5s9a2_pU1IE/maxresdefault.jpg",
       "fecha_video": "2026-12-16T12:59:41Z",
       "en_vivo": false
-    },
-    {
-      "titulo": "🔴 LiVe - eN ViVo - RoBLoX BRaiNRoT 🧠🔥| ¡EVENTO DE SABADO! | TRADEA CON JOGARUSH 😎",
-      "videoId": "I4B4C60lQEM",
-      "url": "https://www.youtube.com/watch?v=I4B4C60lQEM",
-      "embed": "https://www.youtube.com/embed/I4B4C60lQEM?rel=0",
-      "miniatura": "https://i.ytimg.com/vi/I4B4C60lQEM/maxresdefault.jpg",
-      "fecha_video": "2026-12-13T09:27:08Z",
-      "en_vivo": false
     }
   ],
-  "_actualizado": "2026-12-23T20:39:30+00:00"
+  "_actualizado": "2026-12-24T01:26:31+00:00"
 }
