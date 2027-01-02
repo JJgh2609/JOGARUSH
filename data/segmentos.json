@@ -103,6 +103,15 @@
   ],
   "youtube_destacados": [
     {
+      "titulo": "🔴 ¡REGRESAMOS EN VIVO! 🔥 PRIMER LIVE DEL 2027 | ROBLOX con JOGARUSH",
+      "videoId": "BggIhO6H3EU",
+      "url": "https://www.youtube.com/watch?v=BggIhO6H3EU",
+      "embed": "https://www.youtube.com/embed/BggIhO6H3EU?rel=0",
+      "miniatura": "https://i.ytimg.com/vi/BggIhO6H3EU/maxresdefault.jpg",
+      "fecha_video": "2027-01-02T14:58:44Z",
+      "en_vivo": false
+    },
+    {
       "titulo": "🔴 ¡CREAMOS NUESTRO PROPIO JUEGO EN ROBLOX! 😱 ALUXES: Tierra de Dioses 🇲🇽",
       "videoId": "slM__y2L6nw",
       "url": "https://www.youtube.com/watch?v=slM__y2L6nw",
@@ -110,16 +119,7 @@
       "miniatura": "https://i.ytimg.com/vi/slM__y2L6nw/maxresdefault.jpg",
       "fecha_video": "2026-12-24T13:56:52Z",
       "en_vivo": false
-    },
-    {
-      "titulo": "🔴 ¡REGRESAMOS EN VIVO! 🔥 PRIMER LIVE DEL 2027 | ROBLOX con JOGARUSH",
-      "videoId": "BggIhO6H3EU",
-      "url": "https://www.youtube.com/watch?v=BggIhO6H3EU",
-      "embed": "https://www.youtube.com/embed/BggIhO6H3EU?rel=0",
-      "miniatura": "https://i.ytimg.com/vi/BggIhO6H3EU/maxresdefault.jpg?v=6b3848fb",
-      "fecha_video": "2026-12-24T01:13:11Z",
-      "en_vivo": false
     }
   ],
-  "_actualizado": "2027-01-02T13:38:00+00:00"
+  "_actualizado": "2027-01-02T19:58:39+00:00"
 }
